@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#123b5d">
+  <meta name="description" content="دليل مجاني للعثور على الفنيين والحرفيين بالقرب منك والتواصل معهم مباشرة.">
+  <title>فنيون وحرفيون بالقرب منك</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#"><span class="brand-mark">⌁</span><span><b>فنيون وحرفيون</b><small>بالقرب منك</small></span></a>
+  <nav><a href="#categories">التخصصات</a><a href="#workers">الفنيون</a><a href="#about">عن الموقع</a></nav>
+  <a class="join-link" href="#join">أضف بياناتك مجانًا</a>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-content">
+      <span class="eyebrow">دليل الخدمات المحلية</span>
+      <h1>اعثر على الفني<br>المناسب بالقرب منك</h1>
+      <p>ابحث حسب المهنة والمنطقة، وتواصل مباشرة مع الفني دون وسيط أو عمولة.</p>
+      <div class="searchbar"><input id="searchInput" type="search" placeholder="ابحث عن مهنة أو اسم فني..." aria-label="بحث"><button id="searchBtn">بحث</button></div>
+      <div class="hero-points"><span>✓ مجاني للجميع</span><span>✓ تواصل مباشر</span><span>✓ ملفات بعد المراجعة</span></div>
+    </div>
+    <div class="hero-art" aria-hidden="true"><div class="tool-circle">🔧</div><div class="tool-tag tag-one">كهرباء</div><div class="tool-tag tag-two">سباكة</div><div class="tool-tag tag-three">تكييف</div></div>
+  </section>
+
+  <section class="section" id="categories">
+    <div class="section-heading"><div><span class="eyebrow">تصفح حسب الخدمة</span><h2>التخصصات المهنية</h2></div><span class="muted">اختر تخصصًا لعرض الفنيين</span></div>
+    <div class="category-grid" id="categoryGrid"></div>
+  </section>
+
+  <section class="section workers-section" id="workers">
+    <div class="section-heading"><div><span class="eyebrow">دليلنا المحلي</span><h2>الفنيون المسجلون</h2></div><select id="areaFilter" aria-label="تصفية حسب المنطقة"><option value="">كل المناطق</option></select></div>
+    <div id="workerList" class="worker-grid"></div>
+    <p id="emptyState" class="empty-state">لا توجد ملفات فنيين منشورة حاليًا. نراجع الطلبات قبل عرضها لضمان جودة الدليل.</p>
+  </section>
+
+  <section class="join-section" id="join">
+    <div><span class="eyebrow light">هل تقدم خدمة مهنية؟</span><h2>انضم إلى الدليل مجانًا</h2><p>أرسل بياناتك، وبعد مراجعتها والموافقة عليها ستظهر في قائمة الفنيين.</p></div>
+    <form id="joinForm" class="join-form">
+      <label>الاسم<input name="name" required maxlength="80" placeholder="الاسم الكامل"></label>
+      <label>رقم واتساب<input name="phone" required inputmode="tel" placeholder="مثال: 9665xxxxxxxx"></label>
+      <label>المهن والخدمات<input name="trades" required placeholder="مثال: كهربائي، فني تكييف"></label>
+      <label>الأحياء أو المناطق<input name="areas" required placeholder="مثال: الرياض - النسيم، الروضة"></label>
+      <label>وصف مختصر<textarea name="description" rows="3" maxlength="500" placeholder="خبرتك والخدمات التي تقدمها"></textarea></label>
+      <label>رابط معرض أعمالك (اختياري)<input name="portfolio" type="url" placeholder="https://..."></label>
+      <button class="primary-btn" type="submit">إرسال طلب التسجيل</button>
+      <small>إرسال الطلب لا يعني نشره تلقائيًا؛ النشر بعد موافقة إدارة الموقع.</small>
+      <p id="joinStatus" class="form-status" role="status"></p>
+    </form>
+  </section>
+
+  <section class="about section" id="about"><span class="eyebrow">عن المنصة</span><h2>حلقة وصل بين العميل وصاحب الخبرة</h2><p>منصة عرض مجانية تساعدك على الوصول إلى الفنيين والحرفيين حسب التخصص والمنطقة. لا نتقاضى عمولات ولا نستقبل أي مدفوعات.</p><div class="about-cards"><article>📍<b>بحث حسب المنطقة</b><span>اعثر على الخدمات في الأحياء القريبة.</span></article><article>🧰<b>تخصصات متعددة</b><span>يمكن للفني إضافة أكثر من مهنة.</span></article><article>💬<b>تواصل مباشر</b><span>الاتفاق والتواصل مباشرة بين الطرفين.</span></article></div></section>
+</main>
+<footer><b>فنيون وحرفيون بالقرب منك</b><p>⚠️ الموقع منصة عرض مجانية، والتواصل والاتفاق المالي يتمان مباشرة بين العميل والفني.</p><small>© <span id="year"></span> جميع الحقوق محفوظة</small></footer>
+<script src="assets/app.js"></script>
+</body></html>
